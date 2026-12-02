@@ -21,5 +21,5 @@ python gff_extract.py -i input_directory -o output directory --prefix NosZ --bef
 
 # The GraftM folder contains hmm file and taxonomy files for 269 NosZ sequences
 
-# Update on May 26, 2026
-The previous version of GraftM NosZ has corrupted, and a new version has been generated. The GraftM algorithm has automatically reroot the tree already, and I looked into this, the node ID refer to clade I, II and III are 514, 192, and 381, respectively.
+# Update on Dec 2, 2026
+The tree node ID has brought confusions, and some further clarifications are made here: To determine the node IDs for clade I, II, III, please upload the GraftM269NosZ.tre file to iTOL for visualization, and reroot the tree at mid-point, the node IDs corresponding to clade I, II, III are I126, I128 and I317, which contains respectively 97, 67 and 95 representative sequences.
